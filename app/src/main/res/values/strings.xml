@@ -1,3 +1,19 @@
 <resources>
-    <string name="app_name">Weather App</string>
+    <string name="app_name">郭理杰2024110213</string>
+    <string name="title_main">城市列表</string>
+    <string name="title_detail">天气详情</string>
+    <string name="loading_cities">正在用多线程读取城市列表（res/raw/citycode.json）…</string>
+    <string name="city_count">共 %1$d 个城市（Gson 解析自 citycode.json）</string>
+    <string name="loading_weather">正在请求天气数据…</string>
+    <string name="load_failed">加载失败：%1$s</string>
+    <string name="retry">重试</string>
+    <string name="humidity">湿度</string>
+    <string name="quality">空气质量</string>
+    <string name="pm25">PM2.5</string>
+    <string name="wind">风向风力</string>
+    <string name="update_time">更新时间</string>
+    <string name="notice">温馨提醒</string>
+    <string name="forecast_title">未来天气</string>
+    <string name="yesterday_title">昨天</string>
+    <string name="detail_hint">点击城市查看详情</string>
 </resources>
